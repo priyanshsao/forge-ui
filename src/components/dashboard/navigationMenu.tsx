@@ -34,7 +34,7 @@ export const NavigationMenu = function () {
       height="100%"
       position="relative"
       overflow="hidden"
-      className="bg-(--gray-2) transition-all  duration-200 ease-in-out">
+      className="bg-(--gray-3) transition-all  duration-200 ease-in-out">
       <NavigationResize state={navigationState} update={setNavigationState} />
       <Box ref={navContainerRef} width="fit-content" height="100%" minHeight="fit-content" py="8">
         {NavigationData.map((data, index) => (

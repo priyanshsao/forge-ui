@@ -4,11 +4,11 @@ import { GoBookmarkFill } from 'react-icons/go';
 const StatusbarDataLeft = [
   {
     icon: GoBellFill,
-    description: 'Notifications(0)',
+    description: 'Notifications (2)',
   },
   {
     icon: GoBookmarkFill,
-    description: 'Bookmark(4)',
+    description: 'Bookmark (4)',
   },
   {
     icon: GoBookmarkFill,
@@ -22,7 +22,7 @@ const StatusbarDataLeft = [
 const StatusbarDataRight = [
   {
     icon: GoBellFill,
-    description: 'Notifications(0)',
+    description: 'Notifications (0)',
   },
   {
     icon: GoBookmarkFill,

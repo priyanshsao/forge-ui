@@ -6,32 +6,30 @@ import { Tooltip } from '@radix-ui/themes';
 
 interface StatusbarItemProps {
   title?: string;
-  icon?: any;
-  description?: React.ReactNode;
+  icon: React.ComponentType<{ size: string }>;
+  description: React.ReactNode;
   loading?: boolean;
   custom?: React.ReactNode;
   className?: string;
 }
 
 const StatusbarItem = function ({
-  title,
+  title = '',
   icon: Icon,
   description,
   loading = false,
   custom,
   className,
 }: StatusbarItemProps) {
+  const visualElement = loading ? <Spinner /> : (custom ?? (Icon ? <Icon size="20px" /> : null));
+  className ?? (className = 'hover:bg-(--gray-5) text-(--gray-12)/60 hover:text-(--gray-12)');
+
   return (
-    <Box
-      width="fit-content"
-      height="100%"
-      px="8px"
-      className={className ? className : 'hover:bg-(--gray-3) text-(--gray-12)/60 hover:text-(--gray-12)'}>
-      <Tooltip content={loading ? 'Loading' : description}>
+    <Box width="fit-content" height="100%" px="8px" className={className}>
+      <Tooltip content={description}>
         <Flex width="fit-content" height="100%" align="center" gap="4">
-          {loading ? <Spinner /> : undefined}
-          {loading ? undefined : Icon ? <Icon size="20px" /> : custom ? custom : undefined}
-          {title ? title : ''}
+          {visualElement}
+          {title}
         </Flex>
       </Tooltip>
     </Box>

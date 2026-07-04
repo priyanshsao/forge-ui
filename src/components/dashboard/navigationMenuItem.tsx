@@ -28,9 +28,9 @@ const NavigationMenuItem = function ({
   let tooltipClass: string = '';
 
   if (active) {
-    className += 'bg-(--gray-5) border-l-(--accent-10) ';
+    className += 'bg-(--gray-6) border-l-(--accent-10) ';
   } else {
-    className += 'hover:bg-(--gray-4) border-transparent text-(--gray-12)/60 hover:text-(--gray-12) ';
+    className += 'hover:bg-(--gray-5) border-transparent text-(--gray-12)/60 hover:text-(--gray-12) ';
   }
 
   if (navState) {
@@ -56,7 +56,7 @@ const NavigationMenuItem = function ({
               {title}
             </Text>
           </Flex>
-        ) : undefined}
+        ) : null}
       </Flex>
     </Tooltip>
   );
