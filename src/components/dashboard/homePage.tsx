@@ -1,8 +1,5 @@
-interface HomePageProps {
-  url: string;
-  update: (value: string) => void;
-}
+import type { PageProps } from './page';
 
-export const HomePage = function ({ url, update }: HomePageProps) {
+export const HomePage = function ({ url, update }: PageProps) {
   return <>Home page url: {url}</>;
 };
