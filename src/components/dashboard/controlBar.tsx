@@ -1,6 +1,6 @@
-import { Button, Flex, Text } from '@radix-ui/themes';
+import { Button, Flex, Text, Tooltip } from '@radix-ui/themes';
 import type { PageProps } from './page';
-import { GoChevronLeft, GoGear } from 'react-icons/go';
+import { GoGear } from 'react-icons/go';
 
 export const ControlBar = function ({ url, update }: PageProps) {
   const separationIndex = url.lastIndexOf('/');
@@ -9,18 +9,17 @@ export const ControlBar = function ({ url, update }: PageProps) {
 
   return (
     <Flex width="100%" height="48" gap="4" pr="16px">
-      <Button variant="ghost">
-        <GoChevronLeft size="28px" className="text-(--gray-12)" onClick={() => update(prevUrl)} />
-      </Button>
       <Flex width="100%" height="100%" align="center">
         <Text className="text-(--gray-10) hover:text-(--gray-11)" onClick={() => update(prevUrl)}>
           {prevUrl}
         </Text>
-        <Text className="text-(--gray-12)">{currentPage}</Text>
+        <Text className="text-(--gray-11)">{currentPage}</Text>
       </Flex>
-      <Button variant="ghost">
-        <GoGear size="28px" className="text-(--gray-12)" />
-      </Button>
+      <Tooltip content="settings">
+        <Button variant="ghost" color="gray" radius="full">
+          <GoGear size="28px" className="text-(--gray-11)" />
+        </Button>
+      </Tooltip>
     </Flex>
   );
 };
