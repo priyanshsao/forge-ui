@@ -3,7 +3,6 @@ import { Box } from '@radix-ui/themes';
 import { Progress } from '@radix-ui/themes';
 import type { ProgressProps } from '@radix-ui/themes';
 import { motion } from 'motion/react';
-import type { Dispatch, SetStateAction } from 'react';
 
 interface LoaderProps extends ProgressProps {
   className?: string;

@@ -1,12 +1,12 @@
 import { Box } from '@radix-ui/themes';
 
-interface NavigationResizeProps {
+interface props {
   state: boolean;
   update: (value: boolean) => void;
 }
 
-// Todo: need to add resize feature.
-const NavigationResize = function ({ state, update }: NavigationResizeProps) {
+// Todo: need to add resize scale feature.
+export const NavigationResize = function ({ state, update }: props) {
   return (
     <Box
       width="2px"
@@ -17,6 +17,3 @@ const NavigationResize = function ({ state, update }: NavigationResizeProps) {
       onClick={() => update(!state)}></Box>
   );
 };
-
-export { NavigationResize };
-export type { NavigationResizeProps };

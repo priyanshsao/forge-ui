@@ -1,6 +1,5 @@
 import { Flex } from '@radix-ui/themes';
 import { motion } from 'motion/react';
-
 import { Statusbar } from './statusbar.tsx';
 import { Content } from './content';
 

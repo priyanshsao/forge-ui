@@ -1,5 +1,4 @@
 import { useLayoutEffect, useRef, useState, type RefObject } from 'react';
-
 import { Box } from '@radix-ui/themes';
 import { NavigationMenuItem } from './navigationMenuItem';
 import { NavigationResize } from './navigationResize';

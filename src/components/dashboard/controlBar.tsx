@@ -1,4 +1,7 @@
-import { Button, Flex, Text, Tooltip } from '@radix-ui/themes';
+import { Button } from '@radix-ui/themes';
+import { Flex } from '@radix-ui/themes';
+import { Text } from '@radix-ui/themes';
+import { Tooltip } from '@radix-ui/themes';
 import type { PageProps } from './page';
 import { GoGear } from 'react-icons/go';
 

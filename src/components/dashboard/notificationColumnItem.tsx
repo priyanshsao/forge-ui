@@ -1,6 +1,10 @@
-import { Box, Flex, Text } from '@radix-ui/themes';
+import { Box } from '@radix-ui/themes';
+import { Flex } from '@radix-ui/themes';
+import { Text } from '@radix-ui/themes';
 import { useState, type Dispatch, type SetStateAction } from 'react';
-import { GoAlert, GoCheckCircle, GoInfo } from 'react-icons/go';
+import { GoAlert } from 'react-icons/go';
+import { GoCheckCircle } from 'react-icons/go';
+import { GoInfo } from 'react-icons/go';
 import { NotificationColumnOption } from './notificationColumnOption';
 
 type variant = 'success' | 'error' | 'warning' | 'info';
@@ -16,26 +20,26 @@ export interface props {
 }
 
 export const NotificationColumnItem = function ({ type, active = false, id, title, description, update, time }: props) {
+  // hover state
   const [hover, setHover] = useState(false);
 
-  let containerClass = 'hover:bg-(--gray-3) border-2 border-(--gray-5) ';
+  let containerClass = 'hover:bg-(--gray-3) border border-(--gray-5) ';
+  let iconClass = '';
   let Icon = GoAlert;
 
   if (type === 'success') {
     Icon = GoCheckCircle;
-    containerClass += 'text-(--green-10)/90 ';
-    active && (containerClass += 'border-l-(--green-9) ');
+    iconClass += 'text-(--green-10)/90 ';
   } else if (type == 'error') {
-    containerClass += 'text-(--red-10)/90 ';
-    active && (containerClass += 'border-l-(--red-9) ');
+    iconClass += 'text-(--red-10)/90 ';
   } else if (type == 'warning') {
-    containerClass += 'text-(--yellow-10)/90 ';
-    active && (containerClass += 'border-l-(--yellow-9) ');
+    iconClass += 'text-(--yellow-10)/90 ';
   } else if (type == 'info') {
     Icon = GoInfo;
-    containerClass += 'text-(--blue-9) ';
-    active && (containerClass += 'border-l-(--blue-9) ');
+    iconClass += 'text-(--blue-9) ';
   }
+
+  active && (containerClass += 'border-l-(--blue-8) ');
 
   return (
     <Flex
@@ -46,7 +50,7 @@ export const NotificationColumnItem = function ({ type, active = false, id, titl
       onClick={() => update(prev => prev.map((_, i) => i === id))}
       onMouseEnter={() => setHover(true)}
       onMouseLeave={() => setHover(false)}>
-      <Icon size="25px" />
+      <Icon size="25px" className={iconClass} />
       <Flex flexGrow="1" direction="column">
         <Text size="5" className="text-(--gray-12)">
           {title}

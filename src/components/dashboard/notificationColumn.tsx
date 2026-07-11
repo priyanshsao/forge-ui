@@ -7,10 +7,11 @@ import { ScrollArea } from '@radix-ui/themes';
 import { Text } from '@radix-ui/themes';
 
 export const NotificationColumn = function () {
+  // notification active state
   const [active, setActive] = useState([false, false, false, false]);
 
   return (
-    <ScrollArea type="scroll" scrollbars="vertical" style={{ height: 640 }}>
+    <ScrollArea type="scroll" scrollbars="vertical" style={{ height: 670 }}>
       <Table.Root variant="surface">
         <Table.Header>
           <Table.ColumnHeaderCell>
