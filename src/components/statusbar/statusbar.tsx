@@ -1,5 +1,5 @@
 import { Flex } from '@radix-ui/themes';
-import { StatusbarItem } from './statusbarItem';
+import { StatusbarItem } from '../statusbar/statusbarItem.tsx';
 import { StatusbarDataLeft, StatusbarDataRight } from './statusbar.ts';
 
 export const Statusbar = function () {
