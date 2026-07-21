@@ -9,7 +9,7 @@ import { App } from './App.tsx';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <Theme accentColor="plum" grayColor="gray" appearance="dark">
+    <Theme accentColor="indigo" grayColor="gray" appearance="dark">
       <App />
     </Theme>
   </StrictMode>,

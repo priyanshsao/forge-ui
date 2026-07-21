@@ -1,4 +1,4 @@
-import { Button } from '@radix-ui/themes';
+import { IconButton } from '@radix-ui/themes';
 import { Flex } from '@radix-ui/themes';
 import { Text } from '@radix-ui/themes';
 import { Tooltip } from '@radix-ui/themes';
@@ -19,9 +19,9 @@ export const ControlBar = function ({ url, update }: PageProps) {
         <Text className="text-(--gray-11)">{currentPage}</Text>
       </Flex>
       <Tooltip content="settings">
-        <Button variant="ghost" color="gray" radius="full">
-          <GoGear size="28px" className="text-(--gray-11)" />
-        </Button>
+        <IconButton size="3" variant="soft" color="indigo" highContrast radius="full">
+          <GoGear size="28px" />
+        </IconButton>
       </Tooltip>
     </Flex>
   );
