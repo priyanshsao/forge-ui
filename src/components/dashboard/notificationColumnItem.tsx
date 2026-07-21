@@ -1,4 +1,4 @@
-import { Box } from '@radix-ui/themes';
+import { Box, Checkbox } from '@radix-ui/themes';
 import { Flex } from '@radix-ui/themes';
 import { Text } from '@radix-ui/themes';
 import { useState, type Dispatch, type SetStateAction } from 'react';
@@ -17,9 +17,19 @@ export interface props {
   description: string;
   update: Dispatch<SetStateAction<boolean[]>>;
   time: number;
+  selected: boolean;
 }
 
-export const NotificationColumnItem = function ({ type, active = false, id, title, description, update, time }: props) {
+export const NotificationColumnItem = function ({
+  type,
+  active = false,
+  id,
+  title,
+  description,
+  update,
+  time,
+  selected,
+}: props) {
   // hover state
   const [hover, setHover] = useState(false);
 
@@ -44,12 +54,14 @@ export const NotificationColumnItem = function ({ type, active = false, id, titl
   return (
     <Flex
       minWidth="fit-content"
+      width="100%"
       p="12px"
       gap="24px"
       className={containerClass}
       onClick={() => update(prev => prev.map((_, i) => i === id))}
       onMouseEnter={() => setHover(true)}
       onMouseLeave={() => setHover(false)}>
+      {selected && <Checkbox size="3" color="indigo" defaultChecked={selected} disabled />}
       <Icon size="25px" className={iconClass} />
       <Flex flexGrow="1" direction="column">
         <Text size="5" className="text-(--gray-12)">

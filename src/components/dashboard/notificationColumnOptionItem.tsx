@@ -36,11 +36,11 @@ export const NotificationColumnOptionItem = function ({ type }: props) {
   const tooltip = variantMap[type].tooltip;
 
   if (type === 'delete') {
-    containerClass += 'bg-(--red-4) hover:bg-(--red-6) border-(--red-6) text-(--red-9) ';
+    containerClass += 'bg-(--red-3) hover:bg-(--red-6) border-(--red-6) text-(--red-9) ';
   } else if (type == 'bookmark') {
-    containerClass += 'bg-(--blue-4) hover:bg-(--blue-6) border-(--blue-6) text-(--blue-9) ';
+    containerClass += 'bg-(--blue-3) hover:bg-(--blue-6) border-(--blue-6) text-(--blue-9) ';
   } else {
-    containerClass += 'bg-(--accent-4) hover:bg-(--accent-6) border-(--accent-6) text-(--accent-9) ';
+    containerClass += 'bg-(--accent-3) hover:bg-(--accent-6) border-(--accent-6) text-(--accent-9) ';
   }
 
   return (

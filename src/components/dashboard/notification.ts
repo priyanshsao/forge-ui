@@ -20,7 +20,14 @@ export const NotificationData = [
     time: 17,
   },
   {
-    type: 'warning' as const,
+    type: 'info' as const,
+    title: 'Loresm ipsulen sefru eoarhuo egesb oewfuo wefu wesfuh ',
+    description:
+      'Figma is the leading collaborative design platform for building meaningful products. Design, prototype, and build products faster—while gathering feedback ... 1',
+    time: 17,
+  },
+  {
+    type: 'info' as const,
     title: 'Loresm ipsulen sefru eoarhuo egesb oewfuo wefu wesfuh ',
     description:
       'Figma is the leading collaborative design platform for building meaningful products. Design, prototype, and build products faster—while gathering feedback ... 1',
@@ -34,14 +41,7 @@ export const NotificationData = [
     time: 17,
   },
   {
-    type: 'warning' as const,
-    title: 'Loresm ipsulen sefru eoarhuo egesb oewfuo wefu wesfuh ',
-    description:
-      'Figma is the leading collaborative design platform for building meaningful products. Design, prototype, and build products faster—while gathering feedback ... 1',
-    time: 17,
-  },
-  {
-    type: 'warning' as const,
+    type: 'info' as const,
     title: 'Loresm ipsulen sefru eoarhuo egesb oewfuo wefu wesfuh ',
     description:
       'Figma is the leading collaborative design platform for building meaningful products. Design, prototype, and build products faster—while gathering feedback ... 1',
