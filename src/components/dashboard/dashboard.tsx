@@ -2,6 +2,7 @@ import { Flex } from '@radix-ui/themes';
 import { motion } from 'motion/react';
 import { Statusbar } from '../statusbar/statusbar.tsx';
 import { Content } from './content';
+import { Providers } from '../store/statusbar.ts';
 
 export default function Dashboard() {
   return (
@@ -23,7 +24,7 @@ export default function Dashboard() {
         }}>
         <Flex direction="column" height="100vh" width="100%">
           <Content />
-          <Statusbar />
+          <Statusbar providers={Providers} />
         </Flex>
       </motion.div>
     </>
